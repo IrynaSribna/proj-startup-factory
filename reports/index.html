@@ -5,29 +5,44 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sales reports</title>
   <link rel="stylesheet" href="styles.css">
+  <script type="module" src="reports.js"></script>
 </head>
 <body>
   <main>
     <h1>Sales reports</h1>
     <p>Browse fictional sales records.</p>
 
-    <div class="table-container" role="region" aria-label="Sales records" tabindex="0">
-      <table aria-label="Sample sales records">
-        <thead>
-          <tr>
-            <th scope="col">Date</th>
-            <th scope="col">Customer</th>
-            <th scope="col" class="amount">Amount (USD)</th>
-            <th scope="col">Status</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td><time datetime="2026-12-08">Dec 8, 2026</time></td><td>Juniper Studio</td><td class="amount">$1,240.00</td><td>Paid</td></tr>
-          <tr><td><time datetime="2026-12-07">Dec 7, 2026</time></td><td>Harbor Paper Co.</td><td class="amount">$385.50</td><td>Pending</td></tr>
-          <tr><td><time datetime="2026-12-04">Dec 4, 2026</time></td><td>Cedar &amp; Finch</td><td class="amount">$720.00</td><td>Paid</td></tr>
-          <tr><td><time datetime="2026-12-02">Dec 2, 2026</time></td><td>Northline Goods</td><td class="amount">$156.00</td><td>Refunded</td></tr>
-        </tbody>
-      </table>
+    <noscript><p>Enable JavaScript to view and filter sales records.</p></noscript>
+
+    <div id="report" hidden>
+      <div class="report-controls">
+        <label for="status-filter">
+          Status
+          <select id="status-filter">
+            <option value="">All statuses</option>
+            <option>Paid</option>
+            <option>Pending</option>
+            <option>Refunded</option>
+            <option>Cancelled</option>
+          </select>
+        </label>
+        <label for="date-order">
+          Date order
+          <select id="date-order">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+          </select>
+        </label>
+        <button id="clear-filter" type="button">Clear filter</button>
+      </div>
+
+      <p class="report-result" role="status" id="report-result"></p>
+      <div class="table-container" role="region" aria-label="Sales records" tabindex="0">
+        <table aria-label="Sample sales records">
+          <thead><tr></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
     </div>
   </main>
 </body>
