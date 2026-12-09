@@ -26,7 +26,7 @@
 
 > note (2026-12-09): Solo self-review of a0a22f2. Inspected headless Chrome screenshots at 1280 × 800 and 390 × 844. The desktop view displays all four columns and four sample records. At narrow width the table is clipped to its horizontal scroll region. Keyboard scrolling was not exercised. The task meets its implementation scope. Formal completion awaits authenticated reviewer approvals required by Startup Factory.
 
-## 2 Filter and sort the report [Active]
+## 2 Filter and sort the report [Review]
 
 **Assignee:** —
 
@@ -36,3 +36,9 @@
 - Verify the default view, filters, sort order, empty state, and reset behavior.
 
 > note (2026-12-09): Implemented and verified the status filter, date order, empty state, and clear action in Chrome. Clearing the status preserves the selected date order. The Cancelled option has no sample records, so it exercises the empty state. The table uses shared row and column definitions for the later CSV export.
+
+> [review-request] (2026-12-09): Solo review handoff for Proj-001 Task 2. The reports page supports status filtering, date ordering, an empty state, and clearing the status while preserving the chosen order. Shared data and column definitions support later CSV export.
+> Commit: 413fb50c2bf26ab544d90fb29286b0739e555196, compared with 7a981329b6ba9eae5a2c0f5e51c5383eb8474501.
+> Files: .workspace/task-manager/2026-12-09-reports-page/feature.md, reports/index.html, reports/report-data.js, reports/reports.js, reports/styles.css
+> Validation: JavaScript syntax checks and the staged whitespace check passed. Local Chrome verified initial rows, status options, date sorting, empty state, and clearing the filter. The updated dropdown arrow spacing was visually checked in Chrome.
+> NOT validated: Other browsers and the hosted GitHub Pages site were not tested for this revision. No automated build, test, lint, or format commands are configured.
