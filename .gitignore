@@ -1,0 +1,7 @@
+.DS_Store
+
+# Installed locally with the Startup Factory CLI
+/.agents/skills/startup-factory/
+# Startup Factory project-local learning history
+/.startup-factory-retrospective.md
+/.startup-factory-retrospective.lock

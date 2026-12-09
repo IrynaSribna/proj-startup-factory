@@ -1,0 +1,65 @@
+:root {
+  color: #172e2c;
+  background: #f2f6f5;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: clamp(1rem, 5vw, 4rem);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+p {
+  margin: 0.75rem 0 2rem;
+  color: #425956;
+}
+
+.table-container {
+  overflow-x: auto;
+  border: 1px solid #cbd9d6;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.table-container:focus-visible {
+  outline: 3px solid #27675e;
+  outline-offset: 3px;
+}
+
+table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.9rem 1rem;
+  text-align: left;
+}
+
+th {
+  background: #e5eeeb;
+  font-size: 0.875rem;
+}
+
+tbody tr + tr {
+  border-top: 1px solid #e1e9e7;
+}
+
+.amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
