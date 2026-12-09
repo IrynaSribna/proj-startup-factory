@@ -26,7 +26,7 @@
 
 > note (2026-12-09): Solo self-review of a0a22f2. Inspected headless Chrome screenshots at 1280 × 800 and 390 × 844. The desktop view displays all four columns and four sample records. At narrow width the table is clipped to its horizontal scroll region. Keyboard scrolling was not exercised. The task meets its implementation scope. Formal completion awaits authenticated reviewer approvals required by Startup Factory.
 
-## 2 Filter and sort the report [Planned]
+## 2 Filter and sort the report [Active]
 
 **Assignee:** —
 
@@ -34,3 +34,5 @@
 - Show a clear message when no records match, with a way to reset the filter.
 - Use one source for the filtered, sorted rows and visible column definitions so the CSV feature can use the same data.
 - Verify the default view, filters, sort order, empty state, and reset behavior.
+
+> note (2026-12-09): Implemented and verified the status filter, date order, empty state, and clear action in Chrome. Clearing the status preserves the selected date order. The Cancelled option has no sample records, so it exercises the empty state. The table uses shared row and column definitions for the later CSV export.
