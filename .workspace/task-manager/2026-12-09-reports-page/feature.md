@@ -8,7 +8,7 @@
 
 **Proposed behavior.** The page opens with a table of sample records. For the first version, use fictional sales records with date, customer, amount, and status columns. Users can filter by status, sort by date with the newest records first by default, and clear the filter. Show an empty state when no records match. Keep the table's column definitions and filtered, sorted rows available for the later CSV export.
 
-## 1 Run a reports page with sample data [Active]
+## 1 Run a reports page with sample data [Review]
 
 **Assignee:** —
 
@@ -17,6 +17,14 @@
 - Verify that the documented command starts the app and the sample rows appear.
 
 > note (2026-12-09): Implemented a static HTML/CSS page. Verified the documented local server returns the four sample rows, expected column headers, and stylesheet. The workspace has no Git repository for the review checkpoint.
+
+> [review-request] (2026-12-09): Solo review handoff for Proj-001. The static reports page and local run instructions are ready for review.
+> Commit: a0a22f2121aa29f5cfd4672fd4ba2a33050d8317 (root commit; no prior baseline).
+> Files: .gitignore, .workspace/task-manager/2026-12-09-reports-csv-export/feature.md, .workspace/task-manager/2026-12-09-reports-page/feature.md, AGENTS.md, README.md, reports/index.html, reports/styles.css
+> Validation: git diff --cached --check passed before committing. The documented local server returned HTTP 200 for HTML and CSS matching the checkpoint byte for byte. The HTML contains four sample rows and the expected column headers.
+> NOT validated: Browser rendering was not inspected. No automated build, test, lint, or format commands are configured.
+
+> note (2026-12-09): Solo self-review of a0a22f2. Inspected headless Chrome screenshots at 1280 × 800 and 390 × 844. The desktop view displays all four columns and four sample records. At narrow width the table is clipped to its horizontal scroll region. Keyboard scrolling was not exercised. The task meets its implementation scope. Formal completion awaits authenticated reviewer approvals required by Startup Factory.
 
 ## 2 Filter and sort the report [Planned]
 
